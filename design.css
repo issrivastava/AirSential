@@ -1,0 +1,8 @@
+body {
+  background: linear-gradient(rgba(247, 246, 246, 0.5)),
+              url('AS.png');
+  background-size: cover;
+  background-position: top;
+  color: rgb(9, 9, 9);
+}
+
